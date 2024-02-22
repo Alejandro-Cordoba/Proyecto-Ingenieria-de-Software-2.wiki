@@ -1,5 +1,5 @@
 
-_**La empresa TecNicha se especializa en la importación y venta de productos para vehículos, distribuyéndolos a los almacenes ubicados en la zona central de la ciudad. Estos productos son adquiridos de diversos proveedores.
+La empresa TecNicha se especializa en la importación y venta de productos para vehículos, distribuyéndolos a los almacenes ubicados en la zona central de la ciudad. Estos productos son adquiridos de diversos proveedores.
 
 El inventario de productos comprende una amplia gama de elementos, incluyendo partes del motor, sistemas de amortiguación, sistemas de frenos y accesorios variados.
 
@@ -9,7 +9,7 @@ Durante el registro de la venta de productos, el vendedor calcula el precio de v
 
 El vendedor cuenta con la capacidad de acceder a la lista de disponibilidad de productos y realizar búsquedas específicas por medio de un código de identificación.
 
-Asimismo, se implementa la funcionalidad de enviar correos electrónicos a los proveedores para solicitar información sobre los productos disponibles en su inventario.**_
+Asimismo, se implementa la funcionalidad de enviar correos electrónicos a los proveedores para solicitar información sobre los productos disponibles en su inventario.
 
 
 | Integrantes | Correo | Rol |
