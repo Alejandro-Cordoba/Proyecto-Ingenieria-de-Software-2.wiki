@@ -1,3 +1,5 @@
+# Proyecto Ingenieria de Software 2 (INVENTARIO DE INSUMOS TECNICOS)
+
 
 La empresa TecNicha se especializa en la importación y venta de productos para vehículos, distribuyéndolos a los almacenes ubicados en la zona central de la ciudad. Estos productos son adquiridos de diversos proveedores.
 
