@@ -1,7 +1,5 @@
 #### Modelo Conceptual
 - [Enunciado del Proyecto](#Enunciado-del-Proyecto) 
-![class-diagram](https://github.com/Alejandro-Cordoba/Proyecto-Ingenieria-de-Software-2/assets/134151543/d2b9f6a4-4695-4d1b-a6a8-2d8881646b33)
-
 - [Modelo Conceptual](#Modelo-conceptual)
 --------------------------------------------------
 #### Análisis
