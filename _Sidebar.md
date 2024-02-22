@@ -1,6 +1,6 @@
 #### Modelo Conceptual
 - [Enunciado del Proyecto](#Enunciado-del-Proyecto) 
-- [Modelo Conceptual](#Modelo-conceptual)
+- [Modelo Conceptual](https://github.com/Alejandro-Cordoba/Proyecto-Ingenieria-de-Software-2/wiki/Modelo-Conceptual)
 --------------------------------------------------
 #### Análisis
 - [Requerimientos](#Requerimientos) 
