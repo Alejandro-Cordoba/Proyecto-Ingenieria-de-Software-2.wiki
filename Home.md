@@ -1,4 +1,4 @@
-# Proyecto Ingenieria de Software 2 (INVENTARIO DE INSUMOS TECNICOS)
+## Proyecto Ingenieria de Software 2 (INVENTARIO DE INSUMOS TECNICOS)
 
 
 La empresa TecNicha se especializa en la importación y venta de productos para vehículos, distribuyéndolos a los almacenes ubicados en la zona central de la ciudad. Estos productos son adquiridos de diversos proveedores.
@@ -20,4 +20,4 @@ Asimismo, se implementa la funcionalidad de enviar correos electrónicos a los p
 | Duvan Lopez| nlopezr6@ucentral.edu.co | Desarrollador |
 | vinni| vinni9@gmail.com | Asesor |
 
-_**en este lado se encontra datos referentes al proyecto de software 2**_
+
