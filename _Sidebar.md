@@ -3,7 +3,7 @@
 - [Modelo Conceptual](https://github.com/Alejandro-Cordoba/Proyecto-Ingenieria-de-Software-2/wiki/Modelo-Conceptual)
 --------------------------------------------------
 #### Análisis
-- [Requerimientos](#Requerimientos) 
+- [Requerimientos](https://github.com/Alejandro-Cordoba/Proyecto-Ingenieria-de-Software-2/wiki/Requerimientos) 
 - [Casos de uso](#Casos-de-uso)
 - [Historias de usuario](#Historias-de-usuario)
 --------------------------------------------------
