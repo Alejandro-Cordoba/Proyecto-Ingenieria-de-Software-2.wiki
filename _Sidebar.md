@@ -5,7 +5,7 @@
 #### Análisis
 - [Requerimientos](https://github.com/Alejandro-Cordoba/Proyecto-Ingenieria-de-Software-2/wiki/Requerimientos) 
 - [Casos de uso](#Casos-de-uso)
-- [Historias de usuario](https://github.com/Alejandro-Cordoba/Proyecto-Ingenieria-de-Software-2/wiki/Historias-de-usuario
+- [Historias de usuario](https://github.com/Alejandro-Cordoba/Proyecto-Ingenieria-de-Software-2/wiki/Historias-de-usuario)
 --------------------------------------------------
 #### Diseño UML de la solución
 - [Diseño UML de la solución](#Diseño-UML-de-la-solución)
