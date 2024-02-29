@@ -1,4 +1,4 @@
-# ** PROYECTO DE INVENTARIO DE INSUMOS TECNICOS**
+# **PROYECTO DE INVENTARIO DE INSUMOS TECNICOS**
 
 
 La empresa TecNicha se especializa en la importación y venta de productos para vehículos, distribuyéndolos a los almacenes ubicados en la zona central de la ciudad. Estos productos son adquiridos de diversos proveedores.
@@ -16,7 +16,7 @@ Asimismo, se implementa la funcionalidad de enviar correos electrónicos a los p
 
 
 
-| **Integrantes **| **Correo** | **Rol **|
+| **Integrantes**| **Correo** | **Rol**|
 | ------ |----- | ---- |
 | Daniel Cordoba| dcordobap1@ucentral.edu.co | Desarrollador |
 | Duvan Lopez| nlopezr6@ucentral.edu.co | Desarrollador |
