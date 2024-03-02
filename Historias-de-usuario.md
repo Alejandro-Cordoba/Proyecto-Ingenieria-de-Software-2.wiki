@@ -1,6 +1,6 @@
 | **Código**| **Descripción** | **usuario funcional** |
 | ------ |----- | ---- | 
-| [HU01](HU-01) | |  |
+| [HU01](HU-01) |Registrar un nuevo producto: |  |
 | [HU02](HU-01) | |  |
 | [HU03](HU-01) | |  |
 | [HU04](HU-01) | |  |
