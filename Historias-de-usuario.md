@@ -1,6 +1,25 @@
 | **Código**| **Descripción** | **usuario funcional** |
 | ------ |----- | ---- | 
-| HU0001| Registrar un nuevo producto: Como administrador de inventario, quiero poder agregar un nuevo producto al sistema, para mantener actualizado el inventario con las últimas adquisiciones.| Daniel |
+| [HU01](HU-01) | |  |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+| **Código**| **Descripción** | **usuario funcional** |
+| ------ |----- | ---- | 
+
 | HU0002| Sumar productos al inventario existente: Como administrador de inventario, quiero que los productos recién agregados se sumen automáticamente al inventario existente,para mantener un registro preciso de las existencias de los productos.| Duvan |
 | HU0003| Registrar ventas de productos: como vendedor, quiero poder registrar la venta de productos, para mantener un seguimiento de las transacciones y actualizar el inventario.| Daniel |
 | HU0004| Visualizar lista de disponibilidad de productos: como vendedor o administrador, quiero ver una lista de productos disponibles en el inventario, para facilitar la búsqueda y selección de productos para los clientes.| Duvan |
