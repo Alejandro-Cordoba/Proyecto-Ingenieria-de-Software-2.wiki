@@ -1,3 +1,23 @@
+| **Código**| **Descripción** | **usuario funcional** |
+| ------ |----- | ---- | 
+| [HU01](HU-01) | |  |
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 | **Código**| **Descripción** | **usuario funcional**|
 | ------ |----- | ---- |
