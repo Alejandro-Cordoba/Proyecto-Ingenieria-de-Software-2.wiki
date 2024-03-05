@@ -1,7 +1,7 @@
 | **Código**| **Descripción** | **Usuario Funcional**|
 | ------ |----- | ---- | 
-| [HU001](HU001) |Registrar un nuevo producto
-| [HU002](HU002) |Actualizacion de productos en el inventario existente
+| [HU001](HU001) |Registrar un nuevo producto | Daniel | 
+| [HU002](HU002) |Actualizacion de productos en el inventario existente | Duvan | 
 | [HU003](HU003) | |  |
 | [HU004](HU004) | |  |
 | [HU005](HU005) | |  |
