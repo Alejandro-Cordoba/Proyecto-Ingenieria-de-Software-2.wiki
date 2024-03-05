@@ -1,14 +1,14 @@
 | **Código**| **Descripción** | **usuario funcional** |
 | ------ |----- | ---- | 
-| [HU01](HU-01) |Registrar un nuevo producto: Como administrador de inventario, quiero poder agregar un nuevo producto al sistema, para mantener actualizado el inventario con las últimas adquisiciones. | Daniel |
-| [HU02](HU-01) | |  |
-| [HU03](HU-01) | |  |
-| [HU04](HU-01) | |  |
-| [HU05](HU-01) | |  |
-| [HU06](HU-01) | |  |
-| [HU07](HU-01) | |  |
-| [HU08](HU-01) | |  |
-| [HU09](HU-01) | |  |
+| [HU001](HU-01) |Registrar un nuevo producto: Como administrador de inventario, quiero poder agregar un nuevo producto al sistema, para mantener actualizado el inventario con las últimas adquisiciones. | Daniel |
+| [HU002](HU-01) |Sumar productos al inventario existente: Como administrador de inventario, quiero que los productos recién agregados se sumen automáticamente al inventario existente,para mantener un registro preciso de las existencias de los productos. | Duvan |
+| [HU003](HU-01) | |  |
+| [HU004](HU-01) | |  |
+| [HU005](HU-01) | |  |
+| [HU006](HU-01) | |  |
+| [HU007](HU-01) | |  |
+| [HU008](HU-01) | |  |
+| [HU009](HU-01) | |  |
 | [HU010](HU-01) | |  |
 | [HU011](HU-01) | |  |
 | [HU012](HU-01) | |  |
