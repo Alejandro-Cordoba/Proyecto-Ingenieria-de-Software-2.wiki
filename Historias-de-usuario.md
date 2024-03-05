@@ -2,18 +2,18 @@
 | ------ |----- | ---- | 
 | [HU001](HU001) |Registrar un nuevo producto: Como administrador de inventario, quiero poder agregar un nuevo producto al sistema, para mantener actualizado el inventario con las últimas adquisiciones. | Daniel |
 | [HU002](HU002) |Sumar productos al inventario existente: Como administrador de inventario, quiero que los productos recién agregados se sumen automáticamente al inventario existente,para mantener un registro preciso de las existencias de los productos. | Duvan |
-| [HU003](HU-01) | |  |
-| [HU004](HU-01) | |  |
-| [HU005](HU-01) | |  |
-| [HU006](HU-01) | |  |
-| [HU007](HU-01) | |  |
-| [HU008](HU-01) | |  |
-| [HU009](HU-01) | |  |
-| [HU010](HU-01) | |  |
-| [HU011](HU-01) | |  |
-| [HU012](HU-01) | |  |
-| [HU013](HU-01) | |  |
-| [HU014](HU-01) | |  |
+| [HU003](HU003) | |  |
+| [HU004](HU004) | |  |
+| [HU005](HU005) | |  |
+| [HU006](HU006) | |  |
+| [HU007](HU007) | |  |
+| [HU008](HU008) | |  |
+| [HU009](HU009) | |  |
+| [HU010](HU010) | |  |
+| [HU011](HU011) | |  |
+| [HU012](HU012) | |  |
+| [HU013](HU013) | |  |
+| [HU014](HU014) | |  |
 
 
 
