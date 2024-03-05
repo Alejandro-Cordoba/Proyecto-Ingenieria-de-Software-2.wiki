@@ -1,7 +1,7 @@
 | **Código**| **Descripción** | **  **|
 | ------ |----- | ---- | 
 | [HU001](HU001) |Registrar un nuevo producto
-| [HU002](HU002) |Sumar productos al inventario existente
+| [HU002](HU002) |Actualizacion de productos en el inventario existente
 | [HU003](HU003) | |  |
 | [HU004](HU004) | |  |
 | [HU005](HU005) | |  |
