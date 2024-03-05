@@ -1,4 +1,4 @@
-| **Código**| **Descripción** | **  **|
+| **Código**| **Descripción** | **Usuario Funcional**|
 | ------ |----- | ---- | 
 | [HU001](HU001) |Registrar un nuevo producto
 | [HU002](HU002) |Actualizacion de productos en el inventario existente
