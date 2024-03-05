@@ -1,6 +1,6 @@
 | **Código**| **Descripción** | **usuario funcional** |
 | ------ |----- | ---- | 
-| [HU01](HU-01) |Registrar un nuevo producto: |  |
+| [HU01](HU-01) |Registrar un nuevo producto: Como administrador de inventario, quiero poder agregar un nuevo producto al sistema, para mantener actualizado el inventario con las últimas adquisiciones. |  |
 | [HU02](HU-01) | |  |
 | [HU03](HU-01) | |  |
 | [HU04](HU-01) | |  |
