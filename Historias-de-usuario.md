@@ -1,4 +1,4 @@
-| **Código**| **Descripción** | **usuario funcional** |
+| **Código**| **Descripción** |
 | ------ |----- | ---- | 
 | [HU001](HU001) |Registrar un nuevo producto
 | [HU002](HU002) |Sumar productos al inventario existente: Como administrador de inventario, quiero que los productos recién agregados se sumen automáticamente al inventario existente,para mantener un registro preciso de las existencias de los productos. | Duvan |
