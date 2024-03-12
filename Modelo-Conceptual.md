@@ -1,4 +1,6 @@
-![class-diagram](https://github.com/Alejandro-Cordoba/Proyecto-Ingenieria-de-Software-2/assets/134151543/f7f2c97b-7b0d-4bbe-b0d1-54db6554913a)
+
+![class-diagram](https://github.com/Alejandro-Cordoba/Proyecto-Ingenieria-de-Software-2/assets/134151543/a1a2988c-77d8-41f5-bcb5-608093d87f82)
+
 
 
 
