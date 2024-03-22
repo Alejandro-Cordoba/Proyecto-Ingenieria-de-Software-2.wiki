@@ -57,13 +57,8 @@ td
 	border:.5pt solid windowtext;
 	background:#B5E6A2;
 	mso-pattern:black none;}
-.xl68
-	{text-align:left;
-	border:.5pt solid windowtext;
-	background:#B5E6A2;
-	mso-pattern:black none;}
 -->
-
+</style>
 </head>
 
 <body link="#467886" vlink="#96607D">
