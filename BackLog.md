@@ -63,7 +63,7 @@ td
 	background:#B5E6A2;
 	mso-pattern:black none;}
 -->
-</style>
+
 </head>
 
 <body link="#467886" vlink="#96607D">
