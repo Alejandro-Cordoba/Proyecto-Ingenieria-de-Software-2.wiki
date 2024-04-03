@@ -66,20 +66,19 @@ td
 
 Codigo | Descripcion | usuario | Puntuacion | Sprint 1 | Sprint 2 | Sprint 3 |
 -- | -- | -- | -- | -- | -- | -- |
-HU001 | Registrar un   nuevo producto | Daniel | 5
-HU002 | Actualizacion   de productos en el inventario existente | Duvan | 5
-HU003 | Registrar   ventas de productos | Daniel | 8
-HU004 | Visualizar   lista de disponibilidad de productos | Duvan | 5
-HU005 | Buscar   producto por código | Daniel | 3
-HU006 | Aplicar   descuento en compras grandes | Daniel | 2
-HU007 | Enviar   solicitud de productos al proveedor | Duvan | 3
-HU008 | Actualizar   información del producto | Daniel | 3
-HU009 | Eliminar   producto del inventario | Duvan | 5
-HU010 | Generar   reportes de ventas | Daniel | 5
-HU011 | Gestionar   proveedores | Duvan | 8
-HU012 | Establecer   niveles de stock mínimo | Daniel | 3
-HU013 | Registrar   devoluciones de productos | Duvan | 8
-HU014 | Notificar al   cliente sobre disponibilidad de productos | Daniel | 5
+HU001 | Registrar un   nuevo producto | Daniel | 5 | x |
+HU002 | Actualizacion   de productos en el inventario existente | Daniel | 5 | x |
+HU003 | Registrar   ventas de productos | Duvan | 8 | x |
+HU004 | Visualizar   lista de disponibilidad de productos | Duvan | 5 | x |
+HU005 | Buscar   producto por código | Daniel | 3 |  || x | 
+HU006 | Aplicar   descuento en compras grandes | Duvan | 2 |  || x |
+HU007 | Enviar   solicitud de productos al proveedor | Daniel | 3 |  || x |
+HU008 | Actualizar   información del producto | Duvan | 3 |  || x |
+HU009 | Eliminar   producto del inventario | Daniel | 5 | |  || x |
+HU010 | Generar   reportes de ventas | Duvan | 5 | |  || x |
+HU011 | Gestionar   proveedores | Daniel | 8 | |  || x |
+HU012 | Establecer   niveles de stock mínimo | Duvan | 3 | |  || x |
+
 
 
 
