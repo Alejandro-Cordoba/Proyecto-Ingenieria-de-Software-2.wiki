@@ -66,7 +66,6 @@ td
 
 |Codigo | Descripcion | usuario | Puntuacion | Sprint 1 | Sprint 2 | Sprint 3 |
 |-- | -- | -- | -- | -- | -- | -- |
-
 (HU001) | Registrar un   nuevo producto | Daniel | 5 | x |
 (HU002) | Actualizacion   de productos en el inventario existente | Daniel | 5 | x |
 (HU003) | Registrar   ventas de productos | Duvan | 8 | x |
