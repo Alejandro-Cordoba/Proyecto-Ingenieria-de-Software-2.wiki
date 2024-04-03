@@ -74,10 +74,10 @@ HU005 | Buscar   producto por código | Daniel | 3 |  | x
 HU006 | Aplicar   descuento en compras grandes | Duvan | 2 |  | x 
 HU007 | Enviar   solicitud de productos al proveedor | Daniel | 3 |  | x 
 HU008 | Actualizar   información del producto | Duvan | 3 |  | x 
-HU009 | Eliminar   producto del inventario | Daniel | 5 | |  || x 
-HU010 | Generar   reportes de ventas | Duvan | 5 | |  || x 
-HU011 | Gestionar   proveedores | Daniel | 8 | |  || x |
-HU012 | Establecer   niveles de stock mínimo | Duvan | 3 | |  || x 
+HU009 | Eliminar   producto del inventario | Daniel | 5 | |  |x|  
+HU010 | Generar   reportes de ventas | Duvan | 5 | |  |x|  
+HU011 | Gestionar   proveedores | Daniel | 8 | |  |x|  
+HU012 | Establecer   niveles de stock mínimo | Duvan | 3 | |  |x|  
 
 
 
