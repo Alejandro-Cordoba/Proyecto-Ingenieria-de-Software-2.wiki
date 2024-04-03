@@ -64,8 +64,8 @@ td
 <body link="#467886" vlink="#96607D">
 
 
-Codigo | Descripcion | usuario | Puntuacion
--- | -- | -- | --
+Codigo | Descripcion | usuario | Puntuacion | Sprint |
+-- | -- | -- | -- | --
 HU001 | Registrar un   nuevo producto | Daniel | 4
 HU002 | Actualizacion   de productos en el inventario existente | Duvan | 5
 HU003 | Registrar   ventas de productos | Daniel | 8
