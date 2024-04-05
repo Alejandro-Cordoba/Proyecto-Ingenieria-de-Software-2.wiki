@@ -1,4 +1,4 @@
 # DAYLIST
 
-|-------|-----|-------------------------|--------|
-|REUNION|FECHA|DESCRIPCION DE LA REUNION|ACUERDOS|
+|-------------|------------|
+| FECHA - HORA | EVIDENCIA |
