@@ -1,4 +1,4 @@
 # DAYLIST
 
- |-------------|------------|
+
  | FECHA - HORA | EVIDENCIA |
