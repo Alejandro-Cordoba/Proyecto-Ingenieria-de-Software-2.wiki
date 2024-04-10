@@ -13,4 +13,4 @@
 - [Backlop](https://github.com/Alejandro-Cordoba/Proyecto-Ingenieria-de-Software-2/wiki/BackLog#Backlop)
 --------------------------------------------------
 #### Dailys Sprint 1
-- [Sprint 1](https://github.com/Alejandro-Cordoba/Proyecto-Ingenieria-de-Software-2/wiki/BackLog#Backlop)
+- [Sprint 1](https://github.com/Alejandro-Cordoba/Proyecto-Ingenieria-de-Software-2/wiki/Sprint-1)
