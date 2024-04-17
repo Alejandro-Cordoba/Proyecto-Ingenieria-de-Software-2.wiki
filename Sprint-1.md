@@ -4,6 +4,6 @@
 |2|6 de abril del 2024|[Ver más](https://ucentraleduco-my.sharepoint.com/:w:/g/personal/dcordobap1_ucentral_edu_co/EZgYpe9sz-JFlmh6tCAq0nwBZ8-7g1PSGMlzBdvys4bCgw?e=psGHIM)|
 |3|9 de abril del 2024|[Ver más](https://1drv.ms/w/s!AhdHxuN6luwtkj1TTIu6svG7l2oj)|
 |4|11 de abril del 2024|[Daily ^N4.pdf](https://github.com/Alejandro-Cordoba/Proyecto-Ingenieria-de-Software-2/files/14953228/Daily.N4.pdf)|]
-|5|13 de abril del 2024|[Ver más](https://ucentraleduco-my.sharepoint.com/:w:/g/personal/dcordobap1_ucentral_edu_co/EZgYpe9sz-JFlmh6tCAq0nwBZ8-7g1PSGMlzBdvys4bCgw?e=psGHIM)|
+|5|13 de abril del 2024|[Daily N5](file:///C:/Users/Usuario/Downloads/Daily%20N5.pdf)|
 |6|16 de abril del 2024|[Ver más](https://ucentraleduco-my.sharepoint.com/:w:/g/personal/dcordobap1_ucentral_edu_co/EZgYpe9sz-JFlmh6tCAq0nwBZ8-7g1PSGMlzBdvys4bCgw?e=psGHIM)|
 |7|19 de abril del 2024|[Ver más](https://ucentraleduco-my.sharepoint.com/:w:/g/personal/dcordobap1_ucentral_edu_co/EZgYpe9sz-JFlmh6tCAq0nwBZ8-7g1PSGMlzBdvys4bCgw?e=psGHIM)|
