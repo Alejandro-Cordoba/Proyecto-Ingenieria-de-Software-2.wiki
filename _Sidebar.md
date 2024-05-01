@@ -15,4 +15,4 @@
 #### Sprint 1
 - [Dailys](https://github.com/Alejandro-Cordoba/Proyecto-Ingenieria-de-Software-2/wiki/Sprint-1)
 #### Sprint 2
-- [Dailys ](https://github.com/Alejandro-Cordoba/Proyecto-Ingenieria-de-Software-2/wiki/Sprint-2)
+- [Dailys](https://github.com/Alejandro-Cordoba/Proyecto-Ingenieria-de-Software-2/wiki/Dailys-Sprint-2)
