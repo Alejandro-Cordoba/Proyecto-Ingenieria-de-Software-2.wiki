@@ -11,9 +11,7 @@
 | [HU009](HU009) |Eliminar producto del inventario | Duvan|
 | [HU010](HU010) |Generar reportes de ventas | Daniel|
 | [HU011](HU011) |Gestionar proveedores | Duvan|
-| [HU012](HU012) |Establecer niveles de stock mínimo | Daniel|
-| [HU013](HU013) |Registrar devoluciones de productos | Duvan|
-| [HU014](HU014) |Notificar al cliente sobre disponibilidad de productos | Daniel|
+
 
 
 
